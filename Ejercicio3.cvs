@@ -1,0 +1,20 @@
+nombre,tipo,tamaño,permisos
+C:\$Recycle.Bin,Directorio,0,rwx
+C:\$Windows.~WS,Directorio,0,rwx
+C:\Archivos de programa,Directorio,8192,rwx
+C:\Config.Msi,Directorio,1048576,rwx
+C:\Documents and Settings,Directorio,4096,rwx
+C:\DumpStack.log.tmp,Archivo,12288,---
+C:\ESD,Directorio,0,rwx
+C:\hiberfil.sys,Archivo,6575325184,---
+C:\pagefile.sys,Archivo,7210733568,---
+C:\PerfLogs,Directorio,0,rwx
+C:\Program Files,Directorio,8192,rwx
+C:\Program Files (x86),Directorio,8192,rwx
+C:\ProgramData,Directorio,8192,rwx
+C:\Recovery,Directorio,0,rwx
+C:\swapfile.sys,Archivo,16777216,---
+C:\System Volume Information,Directorio,8192,rwx
+C:\Temp,Directorio,0,rwx
+C:\Users,Directorio,4096,rwx
+C:\Windows,Directorio,16384,rwx
